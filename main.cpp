@@ -158,7 +158,7 @@ int main()
                     {
                         words[i].show();
                         found = true;
-                        break; // <-- ADD THIS: Stops the loop once a match is found
+                        break;
                     }
                 }
 
